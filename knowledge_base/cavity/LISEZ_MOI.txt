@@ -1,0 +1,36 @@
+DOSSIER : knowledge_base/cavity/
+========================================
+Déposez ici tous vos documents sur les CAVITÉS GPR.
+
+FORMATS ACCEPTÉS :
+------------------
+1. Fichiers texte (.txt)
+   → Descriptions, notes d'expert, résumés d'articles
+   → Ex : cavity_rapport_chantier.txt
+
+2. Articles / rapports PDF (.pdf)
+   → Articles scientifiques, rapports terrain
+   → Ex : etude_cavites_urbaines.pdf
+
+3. Documents Word (.docx)
+   → Rapports Word sur la détection de cavités
+   → Ex : rapport_cavites_2024.docx
+
+4. Images B-scan + interprétation (.jpg/.png + .txt MÊME NOM)
+   → Déposez l'image ET un fichier texte du même nom
+   → Ex :
+       bscan_cavity_01.jpg   ← image B-scan
+       bscan_cavity_01.txt   ← texte d'interprétation de cette image
+
+   Contenu du .txt (exemple) :
+   ---
+   Image B-scan montrant une cavité à environ 1.2m de profondeur.
+   Hyperbole très marquée, apex à y=0.4 (normalisé).
+   Amplitude élevée (0.85) avec zone d'ombre sous l'apex.
+   Rapport hauteur/largeur hyperbole : 2.3 (typique cavité étroite).
+   Texture irrégulière autour de l'hyperbole.
+   Classification confirmée par sondage : cavité d'air de 30cm de diamètre.
+   ---
+
+NOTE : Les fichiers .txt portant le même nom qu'une image sont
+automatiquement associés à cette image. Ne les déposez pas en double.

@@ -1,0 +1,327 @@
+Title: Subsurface Cavity and Void Detection — Expert Interpretation Guide
+
+================================================================================
+1. DEFINITION AND PHYSICAL CONTEXT
+================================================================================
+
+A subsurface cavity (void) is an air-filled or partially filled underground space
+that generates a characteristic electromagnetic signature in GPR B-scan images
+(radargrams). Cavities can be natural (karst, dissolution voids, lava tubes) or
+anthropogenic (abandoned tunnels, mine galleries, drainage galleries, sinkholes
+caused by pipe leaks).
+
+The primary physical mechanism:
+- The cavity roof creates a strong electromagnetic impedance contrast
+- Air permittivity (εr ≈ 1) vs surrounding soil (εr = 5–25) produces a near-total
+  reflection of the GPR signal at the void boundary
+- This contrast is one of the strongest observable in subsurface GPR surveys
+
+================================================================================
+2. CANONICAL B-SCAN SIGNATURE OF A CAVITY
+================================================================================
+
+2.1 Hyperbolic Diffraction Pattern
+------------------------------------
+A cavity appears as a hyperbola in the B-scan because:
+- As the antenna moves horizontally above the buried object, the two-way travel
+  time to the object follows a hyperbolic curve: t(x) = (2/v) * sqrt(d² + x²)
+  where d = depth to cavity roof, v = EM velocity in soil, x = offset from apex
+
+Visual characteristics:
+- Apex (vertex) of the hyperbola = directly above the cavity roof
+- Hyperbola arms extend laterally with increasing travel time
+- Opening angle of the hyperbola depends on soil velocity (wide arms = fast soil)
+- A CAVITY hyperbola is typically WIDER and MORE OPEN than a utility hyperbola
+  because cavities have larger lateral dimensions
+
+2.2 Amplitude and Polarity
+---------------------------
+- Strong POSITIVE reflection at the cavity roof (soil → air: lower permittivity)
+  → Negative amplitude in standard GPR convention (phase reversal)
+  → Displayed as a bright/white band at the apex depending on display convention
+- Reflection coefficient R ≈ (sqrt(εr_soil) - 1) / (sqrt(εr_soil) + 1)
+  Example: moist soil εr=20 → R ≈ 0.64 (64% energy reflected — very strong)
+
+2.3 Shadow Zone (Signal Dropout)
+----------------------------------
+THE MOST DIAGNOSTIC FEATURE OF AN AIR-FILLED CAVITY:
+- Below the cavity roof, GPR signal is strongly attenuated or completely absent
+- This creates a dark triangular/conical zone beneath the hyperbola apex
+- The shadow zone indicates that the void has absorbed or reflected nearly all
+  incident energy — no signal penetrates to greater depths below the void
+- Shadow zone width is proportional to cavity size
+- Partial shadow (not total dropout) can indicate a water-filled or sediment-
+  filled cavity where some signal still passes through
+
+2.4 Ringing / Multiple Reflections
+-------------------------------------
+- Air-filled cavities often show ringing: repeated reflections bouncing between
+  the cavity roof and floor (internal multiples)
+- Ringing appears as parallel repetitive hyperbolas below the primary one,
+  spaced by the two-way travel time within the void
+- Ringing interval → estimates internal void height: h = v_air * t_ring / 2
+  (v_air ≈ 0.30 m/ns)
+- Strong ringing = cavity with significant vertical extent (>20 cm)
+
+2.5 Bottom Reflection (Cavity Floor)
+--------------------------------------
+- If the cavity is large enough and signal penetrates, a secondary weaker
+  hyperbola may appear below the primary one, corresponding to the cavity floor
+- Separation between roof and floor hyperbolas → void height estimation
+- Rarely visible in small (<30 cm) or deep cavities due to signal attenuation
+
+================================================================================
+3. MORPHOLOGICAL ANALYSIS OF THE HYPERBOLA
+================================================================================
+
+3.1 Apex Position
+------------------
+- Horizontal position (x-axis): lateral location of the cavity along the survey line
+- Vertical position (time axis, converted to depth):
+    depth = v * t_apex / 2
+    v must be calibrated from known targets or CMP (Common Mid-Point) analysis
+- Depth accuracy: ±10–20% depending on velocity uncertainty
+
+3.2 Hyperbola Shape and Symmetry
+----------------------------------
+Symmetric hyperbola:
+- Cavity is roughly circular or spherical in cross-section
+- Cavity axis is vertical / horizontal relative to survey direction
+
+Asymmetric hyperbola:
+- One arm steeper than the other → cavity is tilted or elongated
+- Lateral offset of apex from true position → lateral velocity gradient in soil
+- Distorted shape → irregular cavity geometry or cavity in proximity to a
+  vertical structure (wall, pile)
+
+Flat hyperbola (wide opening angle):
+- Soil velocity is high (dry sand, dry gravel)
+- OR the cavity has a large horizontal extent (flat slab-shaped void)
+
+Sharp / narrow hyperbola:
+- Soil velocity is low (saturated clay)
+- OR small point-like void (isolated spherical cavity)
+
+3.3 Hyperbola Aspect Ratio
+----------------------------
+Aspect ratio = vertical extent / horizontal extent of the hyperbola at a given
+amplitude threshold.
+
+High aspect ratio (tall, narrow): typical of a small deep cavity in slow soil
+Low aspect ratio (flat, wide): typical of a large shallow cavity in fast soil
+
+For CAVITY vs UTILITY discrimination:
+- Cavities: tend to produce broader hyperbolas with visible shadow zone
+- Utilities (pipes): narrower hyperbolas, often with ringing but NO shadow zone
+  (because pipes are surrounded by soil, not air on all sides)
+
+================================================================================
+4. AIR-FILLED vs WATER/SEDIMENT-FILLED CAVITIES
+================================================================================
+
+Feature              | Air-Filled Cavity      | Water/Sediment-Filled Cavity
+---------------------|------------------------|------------------------------
+Reflection polarity  | Negative (phase flip)  | Positive (no phase flip)
+Amplitude at roof    | Very high              | Moderate to high
+Shadow zone          | Strong / complete      | Partial or absent
+Ringing              | Strong, multiple       | Weak or absent
+Floor reflection     | Possible (strong)      | Possible (weak)
+Risk level           | Higher (collapse)      | Moderate (may compact)
+
+Water-filled voids: εr_water ≈ 80 → strong positive reflection, no shadow,
+no ringing. Often associated with pipe leaks or high water table zones.
+
+================================================================================
+5. DIFFERENTIATION: CAVITY vs OTHER ANOMALIES
+================================================================================
+
+5.1 Cavity vs Buried Pipe (Utility)
+--------------------------------------
+                     | CAVITY                    | METALLIC PIPE
+---------------------|---------------------------|-------------------------
+Hyperbola width      | Wide (large target)       | Narrow (small target)
+Shadow zone          | YES — diagnostic          | NO (signal continues)
+Ringing              | YES (air multiples)       | YES (but different pattern)
+Amplitude            | Very high (broad zone)    | Very high (point-like)
+Secondary reflection | Possible (floor)          | NO
+Continuity           | Localized (discrete)      | Continuous along pipe axis
+
+5.2 Cavity vs Natural Layer Boundary
+---------------------------------------
+- Layer boundaries: continuous horizontal reflections across the full profile
+- Cavity: localized anomaly, breaks the horizontal layer continuity
+- A cavity disturbs the surrounding stratigraphy — look for disrupted layers
+  immediately around the hyperbola
+
+5.3 Cavity vs Buried Masonry / Stone Block
+--------------------------------------------
+- Masonry: moderate amplitude, no shadow, no ringing
+- Cavity: much higher amplitude, shadow zone, possible ringing
+- Masonry reflection is more diffuse; cavity is sharp and localized
+
+5.4 Cavity vs Tree Root / Organic Inclusion
+---------------------------------------------
+- Tree roots: small irregular hyperbolas at shallow depth (<0.5m), low amplitude
+- Cavity: larger, deeper, much higher amplitude with shadow zone
+- Multiple overlapping small hyperbolas at surface = root network, not cavity
+
+================================================================================
+6. DEPTH, SIZE, AND RISK ESTIMATION
+================================================================================
+
+6.1 Depth Estimation
+----------------------
+    depth_to_roof = v_soil * t_apex / 2
+
+Typical EM velocities:
+  Dry sand:       v = 0.12–0.15 m/ns    (εr = 4–6)
+  Moist sand:     v = 0.09–0.12 m/ns    (εr = 6–12)
+  Moist soil:     v = 0.07–0.09 m/ns    (εr = 12–20)
+  Saturated soil: v = 0.05–0.07 m/ns    (εr = 20–30)
+  Clay:           v = 0.05–0.06 m/ns    (εr = 25–40)
+  Dry concrete:   v = 0.10–0.11 m/ns    (εr = 6–9)
+  Asphalt:        v = 0.11–0.13 m/ns    (εr = 5–8)
+
+6.2 Lateral Size Estimation
+-----------------------------
+Estimated cavity diameter ≈ horizontal width of the hyperbola measured at the
+apex level (before the hyperbola arms diverge). This underestimates true size
+due to the point-diffractor assumption in hyperbola fitting.
+
+6.3 Void Height Estimation
+----------------------------
+  void_height = v_air * Δt_ring / 2   (from ringing interval)
+  void_height = v_air * (t_floor - t_roof) / 2   (from floor reflection if visible)
+  v_air = 0.30 m/ns
+
+6.4 Risk Classification
+------------------------
+IMMEDIATE DANGER (red alert):
+- Depth to roof < 0.5m
+- Shadow zone very strong and wide
+- Surface deformation visible or reported
+- Urban context with traffic load
+
+HIGH RISK (orange — urgent investigation):
+- Depth 0.5m–2.0m
+- Strong shadow zone
+- No surface symptoms yet
+- Cover thickness / estimated void diameter ratio < 1.5
+
+MODERATE RISK (yellow — monitoring):
+- Depth 2.0m–5.0m
+- Partial shadow zone (possible partial fill)
+- No surface symptoms
+- Ratio cover / diameter > 2
+
+LOW RISK (green — observation):
+- Depth > 5.0m
+- Weak anomaly, uncertain interpretation
+- Corroboration with other geophysical methods recommended
+
+================================================================================
+7. INTERPRETATION WORKFLOW FOR B-SCAN IMAGES
+================================================================================
+
+Step 1 — Visual inspection
+  → Identify all hyperbolic patterns in the B-scan
+  → Check for shadow zones beneath each hyperbola
+  → Note amplitude anomalies (bright/dark zones)
+
+Step 2 — Feature extraction
+  → Apex position (x, t) → convert t to depth with estimated v
+  → Hyperbola width at apex → estimate lateral size
+  → Check for ringing → estimate void height
+  → Check shadow zone intensity → air vs water-filled
+
+Step 3 — Discrimination
+  → Apply criteria from Section 5 to distinguish cavity from pipe/layer/masonry
+  → Check continuity: single profile or repeated across parallel profiles?
+  → Corroborate with site context (urban geology, known infrastructure)
+
+Step 4 — Risk assessment
+  → Apply Section 6.4 risk classification
+  → Estimate confidence level (high / medium / low)
+  → Formulate recommendation
+
+Step 5 — Report
+  → State: detection confirmed / suspected / uncertain
+  → Depth, estimated size, fill type (air/water/sediment)
+  → Risk level and recommended action
+
+================================================================================
+8. CONFIDENCE INDICATORS IN AUTOMATED CLASSIFICATION
+================================================================================
+
+High confidence (cavity) when ALL of:
+- Hyperbola clearly visible with apex well-defined
+- Shadow zone present (signal dropout > 50% relative to surrounding)
+- Amplitude at apex in top 10% of B-scan dynamic range
+- No competing interpretation (no pipe catalog match, no layer continuity)
+
+Medium confidence when:
+- Hyperbola present but shadow zone partial
+- Amplitude high but ringing absent
+- Depth > 3m (attenuated signal)
+- Proximity to other hyperbolas (overlapping signatures)
+
+Low confidence when:
+- Shallow noisy zone masks signature
+- Multiple overlapping targets
+- Unknown soil velocity (depth estimate uncertain ±30%)
+- Only one profile available (3D confirmation absent)
+
+In these cases, the system should flag for human expert review and recommend
+corroboration by ERT, microgravity, or borehole investigation.
+
+================================================================================
+9. MULTI-PROFILE AND 3D CONSIDERATIONS
+================================================================================
+
+- A true cavity should appear consistently across multiple parallel GPR profiles
+- Isolated hyperbola on a single profile may be a point object (stone, pipe end)
+- In a 3D grid survey: cavity appears as an elliptical or circular anomaly
+  in the horizontal time-slice (C-scan) at the depth of the apex
+- The elongation of the C-scan anomaly reveals the cavity's planimetric shape
+- A single profile crossing a large cavity off-center produces a wider,
+  lower-amplitude hyperbola than a profile crossing the center
+
+================================================================================
+10. RECOMMENDED ACTIONS UPON CAVITY DETECTION
+================================================================================
+
+Immediate:
+1. Mark and secure the area — prevent access and traffic loading
+2. Alert civil engineering authorities and site manager
+3. Document precise GPS location, survey line reference, and depth estimate
+
+Geotechnical investigation:
+4. Corroborate with ERT (Electrical Resistivity Tomography) — low resistivity
+   below cavity = water infiltration; high resistivity = air void
+5. Perform targeted borehole drilling at hyperbola apex location
+6. Endoscopy / camera probe through borehole to characterize void geometry
+7. Conduct 3D GPR grid survey (crossed profiles every 0.5m) to map extent
+
+Remediation options depending on risk level:
+8. Immediate: grouting injection (cement or polyurethane foam) under controlled
+   pressure to fill void without inducing collapse
+9. Medium term: compaction grouting if surrounding soil is loose
+10. Long term: address root cause (pipe leak repair, drainage improvement,
+    surface water management)
+
+Monitoring:
+11. Install settlement sensors if grouting is deferred
+12. Repeat GPR survey after 3–6 months to verify stabilization
+13. Document all findings in a geotechnical report with B-scan images,
+    depth profiles, and risk maps
+
+================================================================================
+SOURCE NOTES
+================================================================================
+Content compiled from:
+- GPR physical principles (electromagnetic diffraction theory)
+- Expert field interpretation guidelines (geotechnical practice)
+- Standard references: Daniels (2004) "Ground Penetrating Radar", IEE
+- Jol (2009) "Ground Penetrating Radar Theory and Applications", Elsevier
+- LCPC/IFSTTAR internal guidelines for urban GPR surveys
+- EN 16975:2017 — Non-destructive testing, Ground penetrating radar

@@ -1,0 +1,9 @@
+Cell 28 [markdown]: ## 11. XAI — Grad-CAM + Extraction features physiques (JSON)
+Cell 29 [code]: import json from PIL import Image as PILImage  # Prendre 2 images par classe depuis le test set from collections import 
+Cell 30 [code]: # Affichage du JSON features pour une image from IPython.display import JSON JSON({     'image': analyses[0]['image_name
+Traceback (most recent call last):
+  File "<string>", line 9, in <module>
+  File "C:\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 58: character maps to <undefined>

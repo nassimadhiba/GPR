@@ -1,0 +1,28 @@
+Title: Ground Penetrating Radar — Physical Principles
+
+Ground Penetrating Radar (GPR) emits short electromagnetic pulses into the ground and records reflected signals. The two-way travel time and amplitude of reflections are displayed as B-scan images (radargrams).
+
+Key GPR parameters:
+- Center frequency: 100 MHz – 2 GHz
+  * Low frequency (100–400 MHz): deep penetration (1–10m), low resolution
+  * High frequency (900 MHz – 2 GHz): shallow penetration (0.1–1m), high resolution
+- Penetration depth: inversely related to frequency and soil conductivity
+- Vertical resolution: approximately v / (4 * f_center)
+- Horizontal resolution: approximately sqrt(v * d / f_center) at depth d
+
+Signal interpretation:
+- Positive amplitude reflection: reflection from higher permittivity medium
+- Negative amplitude reflection: reflection from lower permittivity medium (void/air)
+- Cavity signature: strong reflection at roof + signal dropout below
+- Utility signature: hyperbolic diffraction pattern
+- Intact ground: continuous horizontal layering, no hyperbolas
+
+Dielectric permittivity (εr) controls signal velocity:
+  v = c / sqrt(εr)   where c = 0.3 m/ns
+  Dry sand: εr=4–6, v≈0.13 m/ns
+  Moist soil: εr=15–25, v≈0.07 m/ns
+  Clay: εr=25–40, v≈0.05 m/ns
+  Dry concrete: εr=6–9, v≈0.10 m/ns
+
+Deep learning applied to GPR B-scans:
+CNNs learn to recognize hyperbolic patterns, signal dropout, and horizontal layering directly from raw data. Grad-CAM activation maps highlight the spatial regions most influential for the classification decision, corresponding to physically meaningful zones (depth of target, lateral extent).

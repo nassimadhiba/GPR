@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\user\\\\Desktop\\\\gpr - Copie\"; $notebook = Get-Content train_colab.ipynb -Raw | ConvertFrom-Json; $notebook.cells | Where-Object {$_.cell_type -eq 'code'} | ForEach-Object {$source = $_.source -join ''; if \\($source -match '\\(build_knowledge|retrieve|chroma|RAG\\)'\\) {\"=== Cell: \" + $_.id + \" ===\" + [Environment]::NewLine + $source}} | Select-Object -First 500)",
+      "PowerShell(python \"C:\\\\Users\\\\user\\\\Desktop\\\\gpr - Copie\\\\add_multimodal_cell.py\")"
+    ]
+  }
+}

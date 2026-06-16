@@ -1,0 +1,16 @@
+Title: Intact Ground Characterization
+
+An intact subsurface zone appears in GPR B-scans as uniform, horizontally layered reflections with no anomalies. This is the baseline reference condition.
+
+Characteristics:
+- Continuous parallel horizontal reflections (natural stratigraphic layers)
+- Gradual amplitude decrease with depth (normal attenuation)
+- No point diffractors, no hyperbolas
+- Consistent pattern across the full profile
+
+Typical layers visible:
+- Topsoil / fill (0–0.5m): strong surface reflection
+- Subsoil / subgrade (0.5–1.5m): medium amplitude layering
+- Dense substrate or bedrock: strong flat reflection at depth
+
+Interpretation: no buried objects, voids, or utilities detected. No intervention required.

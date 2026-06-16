@@ -1,0 +1,17 @@
+Title: Buried Utility Detection
+
+Buried utilities (pipes, cables, ducts) produce well-defined hyperbolic reflections in GPR B-scans.
+
+Hyperbola characteristics by utility type:
+- Metallic pipes (steel, cast iron): strong high-amplitude hyperbola with ringing multiples
+- Plastic pipes (PVC, HDPE): weaker hyperbola, requires higher frequency antenna
+- Electrical cables: narrow hyperbola, may appear as a point diffractor
+- Empty conduits: strong amplitude with internal reflections
+
+Depth estimation from hyperbola apex:
+  depth = v * t_apex / 2
+  where v = EM velocity calibrated from the soil
+
+In urban areas, multiple overlapping hyperbolas indicate a dense utility network. GPR is the primary non-destructive method for utility mapping before any excavation work.
+
+Safety: always perform GPR survey before excavation to prevent damage to live utilities.

@@ -1,0 +1,6 @@
+.env
+outputs/chroma_db/
+outputs/models/
+__pycache__/
+*.pyc
+*.pth
